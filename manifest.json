@@ -14921,6 +14921,21 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/41796d7864c6402bac935e4305133075bd3cfcbc8aab1153c8b4762eb53dfb83.webp",
       "sha256": "41796d7864c6402bac935e4305133075bd3cfcbc8aab1153c8b4762eb53dfb83",
       "bytes": 35368
+    },
+    "assets/encounters/siobhan-380/lettre-8d431207e8e2.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/8d431207e8e2a6368129a84f5a92d07eff9247a2417d15488ce845a4b2e6155c.webp",
+      "sha256": "8d431207e8e2a6368129a84f5a92d07eff9247a2417d15488ce845a4b2e6155c",
+      "bytes": 118492
+    },
+    "assets/encounters/siobhan-380/linotte-0ec8fb04571b.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/0ec8fb04571b3f5bbd66a1a1611bee94b903bd005dbec49dbfd3c955329c0adc.webp",
+      "sha256": "0ec8fb04571b3f5bbd66a1a1611bee94b903bd005dbec49dbfd3c955329c0adc",
+      "bytes": 150946
+    },
+    "assets/encounters/siobhan-380/attente-e22fd6a2cbc9.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/e22fd6a2cbc90e64098db8dcea903f00e43b83ce6b656519f308b0fd457fdb28.webp",
+      "sha256": "e22fd6a2cbc90e64098db8dcea903f00e43b83ce6b656519f308b0fd457fdb28",
+      "bytes": 120914
     }
   }
 }
