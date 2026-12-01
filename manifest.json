@@ -14936,6 +14936,16 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/e22fd6a2cbc90e64098db8dcea903f00e43b83ce6b656519f308b0fd457fdb28.webp",
       "sha256": "e22fd6a2cbc90e64098db8dcea903f00e43b83ce6b656519f308b0fd457fdb28",
       "bytes": 120914
+    },
+    "assets/encounters/shoukan-379/pli-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/a726a1f181c15ae1fa37b3ad47ae4bf9eca65c9f52a2ff9b1bca8bf722fcbc84.webp",
+      "sha256": "a726a1f181c15ae1fa37b3ad47ae4bf9eca65c9f52a2ff9b1bca8bf722fcbc84",
+      "bytes": 242008
+    },
+    "assets/encounters/shoukan-379/seau-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/8e7e32c7473debf43903506201b98936c55ede06a808d33dbc5ec0cf8fddda6c.webp",
+      "sha256": "8e7e32c7473debf43903506201b98936c55ede06a808d33dbc5ec0cf8fddda6c",
+      "bytes": 311460
     }
   }
 }
