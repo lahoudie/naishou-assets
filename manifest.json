@@ -14946,6 +14946,16 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/8e7e32c7473debf43903506201b98936c55ede06a808d33dbc5ec0cf8fddda6c.webp",
       "sha256": "8e7e32c7473debf43903506201b98936c55ede06a808d33dbc5ec0cf8fddda6c",
       "bytes": 311460
+    },
+    "assets/encounters/sanru-377/entier-livre-07791b54afda.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/07791b54afda0ab7c2ae5cf62b068611d896609d862a4a3d02e039d40e466293.webp",
+      "sha256": "07791b54afda0ab7c2ae5cf62b068611d896609d862a4a3d02e039d40e466293",
+      "bytes": 94812
+    },
+    "assets/encounters/sanru-377/entier-main-628f93275926.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/628f93275926f274ae3e9e34488ea5bc4e8181bc554f6cb750a1098e7532b096.webp",
+      "sha256": "628f93275926f274ae3e9e34488ea5bc4e8181bc554f6cb750a1098e7532b096",
+      "bytes": 90684
     }
   }
 }
