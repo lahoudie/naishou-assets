@@ -14991,6 +14991,56 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/8e1222dfca4071b4e9c25088bd37910134208e54077f3c1bcb90a4a95d38f9f5.png",
       "sha256": "8e1222dfca4071b4e9c25088bd37910134208e54077f3c1bcb90a4a95d38f9f5",
       "bytes": 279036
+    },
+    "assets/encounters/shin-378/shin-attente-ebd46773425c.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/ebd46773425cc431bc9ef24bd2296bde0d607beaa8bafe57daf64f2e3a80b5f6.webp",
+      "sha256": "ebd46773425cc431bc9ef24bd2296bde0d607beaa8bafe57daf64f2e3a80b5f6",
+      "bytes": 329004
+    },
+    "assets/encounters/shin-378/shin-coussin-47f90d54779d.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/47f90d54779d9a18d023c44660340b5e1c3a7c5e1caca36595a0da89d6ebe19c.webp",
+      "sha256": "47f90d54779d9a18d023c44660340b5e1c3a7c5e1caca36595a0da89d6ebe19c",
+      "bytes": 329700
+    },
+    "assets/encounters/shin-378/shin-document-60a0f1374713.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/60a0f13747133ddba92a3d6ac79c900fd938b279fa3c958a73de346e2f7c358f.webp",
+      "sha256": "60a0f13747133ddba92a3d6ac79c900fd938b279fa3c958a73de346e2f7c358f",
+      "bytes": 352838
+    },
+    "assets/encounters/shin-378/shin-flacon-807420a57258.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/807420a57258aa1d119fe044710f67b0a26330a76ef5b36aac38332855f1c87c.webp",
+      "sha256": "807420a57258aa1d119fe044710f67b0a26330a76ef5b36aac38332855f1c87c",
+      "bytes": 336454
+    },
+    "assets/encounters/niyara-370/attente-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/11964f0661afb0a1449e1c1080dbd2879cb4c8ddb6ceaf488e5953ef899c2f57.webp",
+      "sha256": "11964f0661afb0a1449e1c1080dbd2879cb4c8ddb6ceaf488e5953ef899c2f57",
+      "bytes": 201892
+    },
+    "assets/encounters/niyara-370/cabinet-nuit-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/c9f92a1a40d31419092f48a1dcccf7e6d7404b19c6b4ad5edbeb319e201f825b.webp",
+      "sha256": "c9f92a1a40d31419092f48a1dcccf7e6d7404b19c6b4ad5edbeb319e201f825b",
+      "bytes": 272468
+    },
+    "assets/encounters/niyara-370/doublure-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/80abea99ab5e8df90163472790e0cb565d91504a8bddbfc4060a40b86ea6b9c4.webp",
+      "sha256": "80abea99ab5e8df90163472790e0cb565d91504a8bddbfc4060a40b86ea6b9c4",
+      "bytes": 324060
+    },
+    "assets/encounters/niyara-370/empruntee-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/5ffd2e781a46c1a181141c6fab93921afae599f7f88d62ccd20a6470248c48e3.webp",
+      "sha256": "5ffd2e781a46c1a181141c6fab93921afae599f7f88d62ccd20a6470248c48e3",
+      "bytes": 304800
+    },
+    "assets/encounters/niyara-370/kohi-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/ac183de4d39a476ac39a49525e4626296c28376233b9918cac9736e23458e1b0.webp",
+      "sha256": "ac183de4d39a476ac39a49525e4626296c28376233b9918cac9736e23458e1b0",
+      "bytes": 176052
+    },
+    "assets/encounters/niyara-370/rapport-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/d7b269f06e00885332fa8382f10ebf30df752a665e3f852a3f9e7e16002e2c28.webp",
+      "sha256": "d7b269f06e00885332fa8382f10ebf30df752a665e3f852a3f9e7e16002e2c28",
+      "bytes": 289010
     }
   }
 }
