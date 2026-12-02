@@ -15071,6 +15071,31 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/cac2bddf2c19acc9f60df23840ff1afa034a563086f3b8a7d17aa798577dee16.webp",
       "sha256": "cac2bddf2c19acc9f60df23840ff1afa034a563086f3b8a7d17aa798577dee16",
       "bytes": 159406
+    },
+    "assets/encounters/ryoji-374/col-corbeau-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/6112464a8cdae975bd56d64b448eb7a51ec7f08d602067ebc518cf30d39446f4.webp",
+      "sha256": "6112464a8cdae975bd56d64b448eb7a51ec7f08d602067ebc518cf30d39446f4",
+      "bytes": 265366
+    },
+    "assets/encounters/ryoji-374/dame-grise-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/2b167bcbd6d2717958bdf8cdf965225f464a2ab4ac3090c59a5f3521f8846921.webp",
+      "sha256": "2b167bcbd6d2717958bdf8cdf965225f464a2ab4ac3090c59a5f3521f8846921",
+      "bytes": 193660
+    },
+    "assets/encounters/ryoji-374/ecoute-corbeau-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/bd743ae221c19f0cc4fcb99415538b2b5cea8ec1bffb99515d8ae835162edfe7.webp",
+      "sha256": "bd743ae221c19f0cc4fcb99415538b2b5cea8ec1bffb99515d8ae835162edfe7",
+      "bytes": 240736
+    },
+    "assets/encounters/ryoji-374/masque-corbeau-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/216dd7282c103e2c6e342d083015b12cf72e900f3bd1de7abf24282d2b919035.webp",
+      "sha256": "216dd7282c103e2c6e342d083015b12cf72e900f3bd1de7abf24282d2b919035",
+      "bytes": 292000
+    },
+    "assets/encounters/ryoji-374/seika-corbeau-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/f0f3d97c000d57aea7e86d379fef760b8da241b6081ee99da237fadf85ffbe9a.webp",
+      "sha256": "f0f3d97c000d57aea7e86d379fef760b8da241b6081ee99da237fadf85ffbe9a",
+      "bytes": 464310
     }
   }
 }
