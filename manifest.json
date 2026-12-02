@@ -15041,6 +15041,11 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/d7b269f06e00885332fa8382f10ebf30df752a665e3f852a3f9e7e16002e2c28.webp",
       "sha256": "d7b269f06e00885332fa8382f10ebf30df752a665e3f852a3f9e7e16002e2c28",
       "bytes": 289010
+    },
+    "assets/encounters/kaoru-369/tuile-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/16c122ba1af3d9151d0b12c44d79c35cfa5a56571649df3b92c369ed68007a84.webp",
+      "sha256": "16c122ba1af3d9151d0b12c44d79c35cfa5a56571649df3b92c369ed68007a84",
+      "bytes": 336610
     }
   }
 }
