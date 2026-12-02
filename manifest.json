@@ -15046,6 +15046,31 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/16c122ba1af3d9151d0b12c44d79c35cfa5a56571649df3b92c369ed68007a84.webp",
       "sha256": "16c122ba1af3d9151d0b12c44d79c35cfa5a56571649df3b92c369ed68007a84",
       "bytes": 336610
+    },
+    "assets/encounters/saigo-376/entier-chapeau-65ce82b95d69.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/65ce82b95d693ebdb839e9f820c4a21645867187f3fd08a8eec8fd091576566d.webp",
+      "sha256": "65ce82b95d693ebdb839e9f820c4a21645867187f3fd08a8eec8fd091576566d",
+      "bytes": 104202
+    },
+    "assets/encounters/saigo-376/corde-6e67c59d056a.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/6e67c59d056a9dd4c32581fc608a3605ce2f7449d246493ce59b5c3118cc372a.webp",
+      "sha256": "6e67c59d056a9dd4c32581fc608a3605ce2f7449d246493ce59b5c3118cc372a",
+      "bytes": 105342
+    },
+    "assets/encounters/saigo-376/peche-ee6ab950d294.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/ee6ab950d29417ce9836d0e13944cb9be6c88139153ce56e93dda8e4125df58f.webp",
+      "sha256": "ee6ab950d29417ce9836d0e13944cb9be6c88139153ce56e93dda8e4125df58f",
+      "bytes": 165428
+    },
+    "assets/encounters/saigo-376/entrainement-48e41a68e4e4.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/48e41a68e4e45646d8faaf25087e6afdaf3f80b90d9b6003362f9c8f16139864.webp",
+      "sha256": "48e41a68e4e45646d8faaf25087e6afdaf3f80b90d9b6003362f9c8f16139864",
+      "bytes": 127040
+    },
+    "assets/encounters/saigo-376/temoignage-cac2bddf2c19.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/cac2bddf2c19acc9f60df23840ff1afa034a563086f3b8a7d17aa798577dee16.webp",
+      "sha256": "cac2bddf2c19acc9f60df23840ff1afa034a563086f3b8a7d17aa798577dee16",
+      "bytes": 159406
     }
   }
 }
