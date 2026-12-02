@@ -14961,6 +14961,36 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/7a234590c322c8af66a5768f593028745adcb09044bdbfb39a9cf8dab42ca19e.png",
       "sha256": "7a234590c322c8af66a5768f593028745adcb09044bdbfb39a9cf8dab42ca19e",
       "bytes": 258157
+    },
+    "assets/encounters/sonosuke-382/ecoute-9d2aecebe5e9.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/9d2aecebe5e9ccc8f82cf3786595456a84c477f5fe815e0314c4deb0d9b9f3e7.webp",
+      "sha256": "9d2aecebe5e9ccc8f82cf3786595456a84c477f5fe815e0314c4deb0d9b9f3e7",
+      "bytes": 80846
+    },
+    "assets/encounters/sonosuke-382/planchette-3791b863741e.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/3791b863741efac3d9a0cb46f73a534c9eea12a3ffbd896613de318d2a79da43.webp",
+      "sha256": "3791b863741efac3d9a0cb46f73a534c9eea12a3ffbd896613de318d2a79da43",
+      "bytes": 80474
+    },
+    "assets/encounters/sonosuke-382/carte-082578e20bc3.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/082578e20bc30098da0b3eea56a68c8f5e6b68c1c1c6fe9485fe4d9843efe2d1.webp",
+      "sha256": "082578e20bc30098da0b3eea56a68c8f5e6b68c1c1c6fe9485fe4d9843efe2d1",
+      "bytes": 193410
+    },
+    "assets/encounters/sonosuke-382/baton-0f51d74ae4f3.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/0f51d74ae4f372ae894e4fb38ad9ff9fc645ebb64d2e70e4ef50d8a7dcad6314.webp",
+      "sha256": "0f51d74ae4f372ae894e4fb38ad9ff9fc645ebb64d2e70e4ef50d8a7dcad6314",
+      "bytes": 95700
+    },
+    "assets/encounters/sonosuke-382/bol-31764d885234.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/31764d885234826ad80feb835221d4aa79ab7b36d264666980dd33fcd67eb887.webp",
+      "sha256": "31764d885234826ad80feb835221d4aa79ab7b36d264666980dd33fcd67eb887",
+      "bytes": 185208
+    },
+    "assets/catalog/8e1222dfca4071b4e9c25088.png": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/8e1222dfca4071b4e9c25088bd37910134208e54077f3c1bcb90a4a95d38f9f5.png",
+      "sha256": "8e1222dfca4071b4e9c25088bd37910134208e54077f3c1bcb90a4a95d38f9f5",
+      "bytes": 279036
     }
   }
 }
