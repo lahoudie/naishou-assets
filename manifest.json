@@ -15096,6 +15096,31 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/f0f3d97c000d57aea7e86d379fef760b8da241b6081ee99da237fadf85ffbe9a.webp",
       "sha256": "f0f3d97c000d57aea7e86d379fef760b8da241b6081ee99da237fadf85ffbe9a",
       "bytes": 464310
+    },
+    "assets/encounters/sahira-366/marche-99096bf1fa58.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/99096bf1fa585a7ad09dd6af0e94603b78a89c93c0181e1ec81c6e0d7b254a53.webp",
+      "sha256": "99096bf1fa585a7ad09dd6af0e94603b78a89c93c0181e1ec81c6e0d7b254a53",
+      "bytes": 223388
+    },
+    "assets/encounters/sahira-366/the-30dc6973f6d5.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/30dc6973f6d568eb09f6837cf5df173035885dadc16a1573e29ea7951ee3ce8a.webp",
+      "sha256": "30dc6973f6d568eb09f6837cf5df173035885dadc16a1573e29ea7951ee3ce8a",
+      "bytes": 148824
+    },
+    "assets/encounters/sahira-366/feuille-7726247af012.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/7726247af0124692e6a74488e8adbe353efcd7c75d41d82f908790f8ab4e7b82.webp",
+      "sha256": "7726247af0124692e6a74488e8adbe353efcd7c75d41d82f908790f8ab4e7b82",
+      "bytes": 110750
+    },
+    "assets/encounters/sahira-366/debout-5c8114552152.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/5c811455215213364484d15a9ee4f7fa636c7ffa517313b8bb1cc57ada0ed928.webp",
+      "sha256": "5c811455215213364484d15a9ee4f7fa636c7ffa517313b8bb1cc57ada0ed928",
+      "bytes": 108362
+    },
+    "assets/encounters/sahira-366/assise-4ceded26aa2b.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/4ceded26aa2b1332e5637c3ae20532736325b0178ca797a0a3f7fe54ff284423.webp",
+      "sha256": "4ceded26aa2b1332e5637c3ae20532736325b0178ca797a0a3f7fe54ff284423",
+      "bytes": 171880
     }
   }
 }
