@@ -15121,6 +15121,11 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/4ceded26aa2b1332e5637c3ae20532736325b0178ca797a0a3f7fe54ff284423.webp",
       "sha256": "4ceded26aa2b1332e5637c3ae20532736325b0178ca797a0a3f7fe54ff284423",
       "bytes": 171880
+    },
+    "assets/encounters/nasha-367/rive-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/2e17a2a3e02bbf6a346e9ce676162a913027c5d0d49a82fb5ad240d1bd078203.webp",
+      "sha256": "2e17a2a3e02bbf6a346e9ce676162a913027c5d0d49a82fb5ad240d1bd078203",
+      "bytes": 433658
     }
   }
 }
