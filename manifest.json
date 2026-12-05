@@ -15126,6 +15126,21 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/2e17a2a3e02bbf6a346e9ce676162a913027c5d0d49a82fb5ad240d1bd078203.webp",
       "sha256": "2e17a2a3e02bbf6a346e9ce676162a913027c5d0d49a82fb5ad240d1bd078203",
       "bytes": 433658
+    },
+    "assets/encounters/ishakan-352/main-tendue-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/c8d82cedfd9a31eca6b5882645576435cd2228ec3655bfccf132a51513cc6f39.webp",
+      "sha256": "c8d82cedfd9a31eca6b5882645576435cd2228ec3655bfccf132a51513cc6f39",
+      "bytes": 213410
+    },
+    "assets/encounters/ishakan-352/ecoute-lavis-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/6380441b5a3d30068da56f8b8d43a8629e242fc168b3661c3144921d5990e55a.webp",
+      "sha256": "6380441b5a3d30068da56f8b8d43a8629e242fc168b3661c3144921d5990e55a",
+      "bytes": 104540
+    },
+    "assets/encounters/ishakan-352/roue-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/196c7549de4227479784d56aedb180f2b254713f97b454d688b0746325bc2eb3.webp",
+      "sha256": "196c7549de4227479784d56aedb180f2b254713f97b454d688b0746325bc2eb3",
+      "bytes": 116730
     }
   }
 }
