@@ -15256,6 +15256,16 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/86a0200fdfa11d0b15f434c9c10cbd19d66574b9c6a193cf464503e010618f30.png",
       "sha256": "86a0200fdfa11d0b15f434c9c10cbd19d66574b9c6a193cf464503e010618f30",
       "bytes": 93132
+    },
+    "assets/catalog/1d9302104ebc6a88b25fbc62.png": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/1d9302104ebc6a88b25fbc6267b45fde039409485c58c67a4195c64ca6ea67fd.png",
+      "sha256": "1d9302104ebc6a88b25fbc6267b45fde039409485c58c67a4195c64ca6ea67fd",
+      "bytes": 327596
+    },
+    "assets/encounters/aodhan-adulte.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/61b09cc1c69fe74765083b94aaba2cc2672c1a7809d140def9ad3e99b6d87308.webp",
+      "sha256": "61b09cc1c69fe74765083b94aaba2cc2672c1a7809d140def9ad3e99b6d87308",
+      "bytes": 41240
     }
   }
 }
