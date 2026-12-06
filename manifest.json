@@ -15226,6 +15226,31 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/d8ed35275ec2108fc6d51e4988f18e47e433ca816ea7790425afde440fc117d7.png",
       "sha256": "d8ed35275ec2108fc6d51e4988f18e47e433ca816ea7790425afde440fc117d7",
       "bytes": 293937
+    },
+    "assets/encounters/hiroshi-350/baton-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/bbed462cac0b50776801881741fbab038c9cfea2f4e148961ac195faf578a3e1.avif",
+      "sha256": "bbed462cac0b50776801881741fbab038c9cfea2f4e148961ac195faf578a3e1",
+      "bytes": 65323
+    },
+    "assets/encounters/hiroshi-350/bol-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/c0a88c15ed62381391e7a1093606c80166da004d55a71a98d8bd8af32ffd0301.avif",
+      "sha256": "c0a88c15ed62381391e7a1093606c80166da004d55a71a98d8bd8af32ffd0301",
+      "bytes": 62065
+    },
+    "assets/encounters/hiroshi-350/ecoute-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/8edc029bf9e702452010fb71303e3d64f5b1fc6b9129c08ed45e00d10aead4c9.avif",
+      "sha256": "8edc029bf9e702452010fb71303e3d64f5b1fc6b9129c08ed45e00d10aead4c9",
+      "bytes": 57776
+    },
+    "assets/encounters/hiroshi-350/grains-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/f00a99c296c8ade6d0066f67509dd88fea0bbde00ff3ee1d599c976230b2f698.avif",
+      "sha256": "f00a99c296c8ade6d0066f67509dd88fea0bbde00ff3ee1d599c976230b2f698",
+      "bytes": 62661
+    },
+    "assets/encounters/hiroshi-350/panier-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/e6fae9fdf048e13de7d72ce260b9e6a28d6eb7fc6afe4b06f628bc9550e32abc.avif",
+      "sha256": "e6fae9fdf048e13de7d72ce260b9e6a28d6eb7fc6afe4b06f628bc9550e32abc",
+      "bytes": 63606
     }
   }
 }
