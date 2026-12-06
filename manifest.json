@@ -15266,6 +15266,11 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/61b09cc1c69fe74765083b94aaba2cc2672c1a7809d140def9ad3e99b6d87308.webp",
       "sha256": "61b09cc1c69fe74765083b94aaba2cc2672c1a7809d140def9ad3e99b6d87308",
       "bytes": 41240
+    },
+    "assets/encounters/raehan-368/cael-releve-v1.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/910f9d171a5e83224e2c86cf2a0fae8bd6f68ab3aeb568d72605ea49c7ae1ae2.webp",
+      "sha256": "910f9d171a5e83224e2c86cf2a0fae8bd6f68ab3aeb568d72605ea49c7ae1ae2",
+      "bytes": 137886
     }
   }
 }
