@@ -15141,6 +15141,36 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/196c7549de4227479784d56aedb180f2b254713f97b454d688b0746325bc2eb3.webp",
       "sha256": "196c7549de4227479784d56aedb180f2b254713f97b454d688b0746325bc2eb3",
       "bytes": 116730
+    },
+    "assets/encounters/kazushi-356/journal-ferme.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/664acc5ecdf78daadd29728b142742e9a7cbc4835d2c4635d57d090186d7c864.webp",
+      "sha256": "664acc5ecdf78daadd29728b142742e9a7cbc4835d2c4635d57d090186d7c864",
+      "bytes": 108186
+    },
+    "assets/encounters/kazushi-356/flute-repos.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/a454547cb986403b7102eecd3cc957b996883c7f09fc6d766e0ac43ea6d29cbd.webp",
+      "sha256": "a454547cb986403b7102eecd3cc957b996883c7f09fc6d766e0ac43ea6d29cbd",
+      "bytes": 115868
+    },
+    "assets/encounters/kazushi-356/journal-ouvert.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/8a31a9ee81af12bdce7878a18b206beab4e028fb978f34cdc5bde13bb7885741.webp",
+      "sha256": "8a31a9ee81af12bdce7878a18b206beab4e028fb978f34cdc5bde13bb7885741",
+      "bytes": 107984
+    },
+    "assets/encounters/kazushi-356/flute-jeu.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/23b21c5e38ae0cc37c91e380d54caf40db99f342a40a2ef5c0c9c53b50e4df26.webp",
+      "sha256": "23b21c5e38ae0cc37c91e380d54caf40db99f342a40a2ef5c0c9c53b50e4df26",
+      "bytes": 120766
+    },
+    "assets/encounters/kazushi-356/bokken.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/b0fcb0706dca69c7852bbee9efc3ef56ec1d3ca88f011a0d22aacb434729f498.webp",
+      "sha256": "b0fcb0706dca69c7852bbee9efc3ef56ec1d3ca88f011a0d22aacb434729f498",
+      "bytes": 108136
+    },
+    "assets/encounters/kazushi-356/itsuki-bokken.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/f58a3f3d1fc8ef6d499cdf335531656a877c3ec55d3a56553f8298073a60a3b4.webp",
+      "sha256": "f58a3f3d1fc8ef6d499cdf335531656a877c3ec55d3a56553f8298073a60a3b4",
+      "bytes": 93838
     }
   }
 }
