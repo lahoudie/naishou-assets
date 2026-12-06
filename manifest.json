@@ -15251,6 +15251,11 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/e6fae9fdf048e13de7d72ce260b9e6a28d6eb7fc6afe4b06f628bc9550e32abc.avif",
       "sha256": "e6fae9fdf048e13de7d72ce260b9e6a28d6eb7fc6afe4b06f628bc9550e32abc",
       "bytes": 63606
+    },
+    "assets/battle/kazushi-combat-v1.png": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/86a0200fdfa11d0b15f434c9c10cbd19d66574b9c6a193cf464503e010618f30.png",
+      "sha256": "86a0200fdfa11d0b15f434c9c10cbd19d66574b9c6a193cf464503e010618f30",
+      "bytes": 93132
     }
   }
 }
