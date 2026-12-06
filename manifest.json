@@ -15171,6 +15171,26 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/f58a3f3d1fc8ef6d499cdf335531656a877c3ec55d3a56553f8298073a60a3b4.webp",
       "sha256": "f58a3f3d1fc8ef6d499cdf335531656a877c3ec55d3a56553f8298073a60a3b4",
       "bytes": 93838
+    },
+    "assets/encounters/kiran-358/ecoute-986fcf1d12f3.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/986fcf1d12f36bc28ae8025f6be6fb91320f122ac2a58c13916dea896e32ea36.webp",
+      "sha256": "986fcf1d12f36bc28ae8025f6be6fb91320f122ac2a58c13916dea896e32ea36",
+      "bytes": 279574
+    },
+    "assets/encounters/kiran-358/crayon-38910a46e9fc.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/38910a46e9fcd5cc4df3609a35955743261bb2102a036f1693da0ee05834c6ed.webp",
+      "sha256": "38910a46e9fcd5cc4df3609a35955743261bb2102a036f1693da0ee05834c6ed",
+      "bytes": 289236
+    },
+    "assets/encounters/kiran-358/verre-e0c97ac10f7d.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/e0c97ac10f7d753a567596ab80333c9da0a9680695b74ae5f676e5c9b236c833.webp",
+      "sha256": "e0c97ac10f7d753a567596ab80333c9da0a9680695b74ae5f676e5c9b236c833",
+      "bytes": 279382
+    },
+    "assets/encounters/kiran-358/kamas-3db90263f2eb.webp": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/3db90263f2ebbcaef79957a15b938281a521ec3eff142f00be09803a7343d815.webp",
+      "sha256": "3db90263f2ebbcaef79957a15b938281a521ec3eff142f00be09803a7343d815",
+      "bytes": 278580
     }
   }
 }
