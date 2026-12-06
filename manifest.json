@@ -15191,6 +15191,41 @@
       "url": "https://lahoudie.github.io/naishou-assets/objects/3db90263f2ebbcaef79957a15b938281a521ec3eff142f00be09803a7343d815.webp",
       "sha256": "3db90263f2ebbcaef79957a15b938281a521ec3eff142f00be09803a7343d815",
       "bytes": 278580
+    },
+    "assets/encounters/kohi-359/arc-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/d40401d7a01b60e56932f348225047f72dd2efc656b79ac0a8a04d9e69b1946f.avif",
+      "sha256": "d40401d7a01b60e56932f348225047f72dd2efc656b79ac0a8a04d9e69b1946f",
+      "bytes": 39356
+    },
+    "assets/encounters/kohi-359/assise-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/40cf84459c4523505d54390f2ab704180144c71ac3530c2e6cd49ec6fc1ba401.avif",
+      "sha256": "40cf84459c4523505d54390f2ab704180144c71ac3530c2e6cd49ec6fc1ba401",
+      "bytes": 48780
+    },
+    "assets/encounters/kohi-359/attente-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/a056f5ecdf6b68bc050400ef274a6ff420638102301db046fe7163d6bd3960ce.avif",
+      "sha256": "a056f5ecdf6b68bc050400ef274a6ff420638102301db046fe7163d6bd3960ce",
+      "bytes": 32869
+    },
+    "assets/encounters/kohi-359/corbeau-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/a859237899fd38c33214cc61c3b531a837d8a4a8b003fb6fce3928f1c39e9b85.avif",
+      "sha256": "a859237899fd38c33214cc61c3b531a837d8a4a8b003fb6fce3928f1c39e9b85",
+      "bytes": 42990
+    },
+    "assets/encounters/kohi-359/dossier-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/3dbfa7fed6897f6b67347dedcc9eec7eec7a381ce1bb1c4bf4bd2ebec6363c2b.avif",
+      "sha256": "3dbfa7fed6897f6b67347dedcc9eec7eec7a381ce1bb1c4bf4bd2ebec6363c2b",
+      "bytes": 34996
+    },
+    "assets/encounters/kohi-359/the-v1.avif": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/8ab7bfd0d646b87a2a079d2f214bc5c571f44b914292f6b0b2c996ab992d7301.avif",
+      "sha256": "8ab7bfd0d646b87a2a079d2f214bc5c571f44b914292f6b0b2c996ab992d7301",
+      "bytes": 36209
+    },
+    "assets/catalog/d8ed35275ec2108fc6d51e49.png": {
+      "url": "https://lahoudie.github.io/naishou-assets/objects/d8ed35275ec2108fc6d51e4988f18e47e433ca816ea7790425afde440fc117d7.png",
+      "sha256": "d8ed35275ec2108fc6d51e4988f18e47e433ca816ea7790425afde440fc117d7",
+      "bytes": 293937
     }
   }
 }
